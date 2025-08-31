@@ -4,6 +4,7 @@ import java.util.Scanner;
 public class Arreglos {
     public static void main(String[] args) {
         // Este programa pide el tamaño del arreglo y los elementos del arreglo
+
         int k=10;
         System.out.println("Introduzca el tamaño de su arreglo:");
         int x=tamanioarreglo();
